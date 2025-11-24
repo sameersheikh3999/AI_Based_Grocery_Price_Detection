@@ -74,6 +74,7 @@ Grocery_Price_Detection_AI/
    cd frontend
    npm install
    ```
+   ![Alt text](https://github.com/sameersheikh3999/AI_Based_Grocery_Price_Detection/blob/main/grocery.jpeg)
 
 4. **Run the Application**
    ```bash
